@@ -2,6 +2,8 @@
 
 Portfolio project by `@pkim02`.
 
+**Implementation proof:** see [IMPLEMENTATION.md](IMPLEMENTATION.md) for the CAM/Grad-CAM math-to-code mapping, gradient hook implementation, heatmap generation, and guided backprop evidence.
+
 ## Project Goal
 
 A pair of interpretability notebooks implementing CAM and Grad-CAM to visualize class-discriminative image regions in convolutional networks.
